@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="form-container">
+        <form id="registrationForm" onsubmit="return handleFormSubmit(event)">
+
+            <h2>Personal Information</h2>
+            <hr>
+
+            <label>Full Name:</label>
+            <div class="name-group">
+                <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                <input type="text" id="middleName" name="middleName" placeholder="Middle Name">
+                <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+            </div>
+
+            <label for="userPhoto">Photo:</label>
+            <input type="file" id="userPhoto" name="userPhoto" accept="image/*"><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required><br>
+
+            <label for="birthLocation">Birth Location:</label>
+            <input type="text" id="birthLocation" name="birthLocation" maxlength="64" required><br>
+
+            <label>Sex/Gender:</label>
+            <div class="radio-group">
+                <input type="radio" id="genderMale" name="gender" value="Male" required>
+                <label for="genderMale">Male</label>
+                <input type="radio" id="genderFemale" name="gender" value="Female">
+                <label for="genderFemale">Female</label>
+            </div><br>
+
+            <label for="civilStatus">Civil Status:</label>
+            <select id="civilStatus" name="civilStatus" required>
+                <option value="" disabled selected>Select Status</option>
+                <option value="Single">Single</option>
+                <option value="Married">Married</option>
+                <option value="Divorced">Divorced</option>
+            </select><br>
+
+            <label for="nationality">Nationality:</label>
+            <input type="text" id="nationality" name="nationality" maxlength="64" required><br>
+
+            <label for="religion">Religion:</label>
+            <input type="text" id="religion" name="religion" maxlength="64"><br>
+
+            <h2>Contact Information</h2>
+            <hr>
+
+            <label for="contactNumber">Contact Number:</label>
+            <input type="tel" id="contactNumber" name="contactNumber" pattern="[0-9]{7,20}" title="Please enter a valid phone number (7-20 digits)" required><br>
+
+            <label for="emailAddress">Email Address:</label>
+            <input type="email" id="emailAddress" name="emailAddress" maxlength="64" required><br>
+
+            <label for="homeAddress">Home Address:</label>
+            <textarea id="homeAddress" name="homeAddress" rows="4" cols="50" required></textarea><br>
+
+            <h3>Emergency Contact Details</h3>
+            <label for="ecName">Name:</label>
+            <input type="text" id="ecName" name="ecName" required><br>
+
+            <label for="ecRelationship">Relationship:</label>
+            <input type="text" id="ecRelationship" name="ecRelationship" required><br>
+
+            <label for="ecContactNumber">Contact Number:</label>
+            <input type="tel" id="ecContactNumber" name="ecContactNumber" pattern="[0-9]{7,20}" title="Please enter a valid phone number (7-20 digits)" maxlength="20"><br>
+
+            <h2>Account Setup</h2>
+            <hr>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" maxlength="64" required><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" maxlength="64" required><br>
+
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" maxlength="64" required><br>
+
+            <button type="submit">Register</button>
+
+        </form>
+    </div>
+    <script src="form.js"></script>
+</body>
+</html>
